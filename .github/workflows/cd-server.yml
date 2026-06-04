@@ -40,7 +40,7 @@ jobs:
       image_tag: ${{ steps.vars.outputs.image_tag }}
       ecr_repository_url: ${{ steps.vars.outputs.ecr_repository_url }}
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - name: Set image tag and ECR URL
         id: vars
         # GITHUB_SHA is set once by GitHub Actions at workflow start and never changes, making it safe
@@ -83,7 +83,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
           # Fetch all commit history to avoid "shallow update not allowed" errors when rebasing
           # and pushing back to the repository in the "Commit and push" step.
@@ -174,7 +174,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
           fetch-depth: 0
       - name: Install Kustomize
